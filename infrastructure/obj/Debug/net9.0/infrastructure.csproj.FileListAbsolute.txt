@@ -8,8 +8,9 @@ D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\inf
 D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\infrastructure.AssemblyInfoInputs.cache
 D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\infrastructure.AssemblyInfo.cs
 D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\infrastructure.csproj.CoreCompileInputs.cache
-D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\infrastr.D83B591B.Up2Date
 D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\infrastructure.dll
 D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\refint\infrastructure.dll
 D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\infrastructure.pdb
 D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\ref\infrastructure.dll
+D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\Infrastructure.sourcelink.json
+D:\Documents\Udemy Full stack project\skinet\Infrastructure\obj\Debug\net9.0\Infrastr.15EFFBFE.Up2Date

@@ -30,10 +30,11 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\infrastructure.csproj": {
-                "projectPath": "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\infrastructure.csproj"
+              "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\Infrastructure.csproj": {
+                "projectPath": "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\Infrastructure.csproj"
               }
             }
           }
@@ -48,15 +49,26 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[9.0.6, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
             }
           },
           "imports": [
@@ -78,7 +90,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -108,6 +120,7 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {}
           }
@@ -122,10 +135,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "imports": [
             "net461",
@@ -143,16 +157,16 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\infrastructure.csproj": {
+    "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\infrastructure.csproj",
-        "projectName": "infrastructure",
-        "projectPath": "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\infrastructure.csproj",
+        "projectUniqueName": "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\Infrastructure.csproj",
+        "projectName": "Infrastructure",
+        "projectPath": "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\Infrastructure.csproj",
         "packagesPath": "C:\\Users\\khokha\\.nuget\\packages\\",
         "outputPath": "D:\\Documents\\Udemy Full stack project\\skinet\\Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
@@ -173,10 +187,11 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\Documents\\Udemy Full stack project\\skinet\\Core\\Core.csproj": {
-                "projectPath": "D:\\Documents\\Udemy Full stack project\\skinet\\Core\\Core.csproj"
+              "D:\\Documents\\Udemy Full stack project\\skinet\\core\\Core.csproj": {
+                "projectPath": "D:\\Documents\\Udemy Full stack project\\skinet\\core\\Core.csproj"
               }
             }
           }
@@ -191,11 +206,18 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -212,7 +234,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

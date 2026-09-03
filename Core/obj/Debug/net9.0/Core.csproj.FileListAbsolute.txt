@@ -9,3 +9,4 @@ D:\Documents\Udemy Full stack project\skinet\Core\obj\Debug\net9.0\Core.dll
 D:\Documents\Udemy Full stack project\skinet\Core\obj\Debug\net9.0\refint\Core.dll
 D:\Documents\Udemy Full stack project\skinet\Core\obj\Debug\net9.0\Core.pdb
 D:\Documents\Udemy Full stack project\skinet\Core\obj\Debug\net9.0\ref\Core.dll
+D:\Documents\Udemy Full stack project\skinet\Core\obj\Debug\net9.0\Core.sourcelink.json
